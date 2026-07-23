@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+	<CodeSnippet Format="1.0.0">
+		<Header>
+			<Title>swap</Title>
+			<Shortcut>swap</Shortcut>
+			<Description>変数を入れ替えるスニペット</Description>
+			<Author>kzrnm</Author>
+			<SnippetTypes>
+				<SnippetType>Expansion</SnippetType>
+			</SnippetTypes>
+		</Header>
+		<Snippet>
+			<Code Language="csharp"><![CDATA[($var1$, $var2$) = ($var2$, $var1$);]]></Code>
+			<Declarations>
+				<Literal>
+					<ID>var1</ID>
+					<Default>var1</Default>
+				</Literal>
+				<Literal>
+					<ID>var2</ID>
+					<Default>var2</Default>
+				</Literal>
+			</Declarations>
+		</Snippet>
+	</CodeSnippet>
+	<CodeSnippet Format="1.0.0">
+		<Header>
+			<Title>swapviatmp</Title>
+			<Shortcut>swapviatmp</Shortcut>
+			<Description>一時変数経由で変数を入れ替えるスニペット</Description>
+			<Author>kzrnm</Author>
+			<SnippetTypes>
+				<SnippetType>Expansion</SnippetType>
+			</SnippetTypes>
+		</Header>
+		<Snippet>
+			<Code Language="csharp"><![CDATA[{
+	var tmp = $var1$;
+	$var1$ = $var2$;
+	$var2$ = tmp;
+}]]></Code>
+			<Declarations>
+				<Literal>
+					<ID>var1</ID>
+					<Default>var1</Default>
+				</Literal>
+				<Literal>
+					<ID>var2</ID>
+					<Default>var2</Default>
+				</Literal>
+			</Declarations>
+		</Snippet>
+	</CodeSnippet>
+</CodeSnippets>
